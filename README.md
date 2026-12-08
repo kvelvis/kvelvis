@@ -1,4 +1,4 @@
-<img src="banner.png" alt="안녕하세요, 케이트입니다. Web Designer · Web Publisher" width="100%" />
+<img src="README 1280x320.png" alt="안녕하세요, 케이트입니다. Web Designer · Web Publisher" width="100%" />
 
 <p>
   <a href="https://kvelvis.github.io/kate.portfolio/"><img src="https://img.shields.io/badge/Portfolio-0c0c0d?style=flat-square&logo=googlechrome&logoColor=ededeb" alt="Portfolio" /></a>
